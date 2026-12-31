@@ -116,4 +116,4 @@ So that's a wrap for my 2026 transparency report. This year was a °pop° in my 
 
 </br>
 
-🤖 *This article was written <u>without</u> the help of an AI*
+🤖 *This article was written <u>without</u> the help of an AI. Even proof-reading it, could you believe that*
